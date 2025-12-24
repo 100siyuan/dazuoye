@@ -53,3 +53,16 @@ dkms.conf
 
 # debug information files
 *.dwo
+# Visual Studio 配置文件
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+# 编译生成文件
+*.o
+club_system
+# 数据文件
+data/*.dat
+data/logs.txt
+# Windows系统文件
+Thumbs.db
